@@ -1,5 +1,11 @@
 # TH02 - Ứng dụng danh sách học liệu REST API
 
+## 1. Thông tin sinh viên
+
+- **Họ và tên:** Lâm Minh Khang
+- **Lớp:** CĐ_CNTT18A
+- **Bài thực hành:** TH02 – Course-api
+
 ## Thông tin bài thực hành
 
 - **Môn học:** Lập trình ứng dụng di động
